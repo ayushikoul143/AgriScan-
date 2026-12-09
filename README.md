@@ -29,3 +29,4 @@
 ```bash
 git clone [https://github.com/ayushi-koul/AgriScan.git](https://github.com/ayushi-koul/AgriScan.git)
 cd AgriScan
+.
