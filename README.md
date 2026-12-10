@@ -1,4 +1,18 @@
 https://www.agensi.io/r/AYUSHIKOUL
+[![Agensi Skill](https://img.shields.io/badge/Agensi-AI%20Agent%20Skill-10b981?style=flat&logo=robot)](https://www.agensi.io/r/AYUSHIKOUL)
+
+## 🤖 Run AgriScan Inside Your AI Agent (No API Keys Required)
+
+Prefer running AgriScan directly from **Claude Code**, **Cursor**, **Codex CLI**, **VS Code Copilot**, or **Gemini CLI** without setting up a local server or Groq API key?
+
+Get the packaged **AgriScan Agent Skill** on Agensi:
+👉 **[Install AgriScan on Agensi](https://www.agensi.io/r/AYUSHIKOUL)**
+
+### What's Included in the Agent Skill
+* **Leaf Pathology Diagnosis:** Structured visual symptom grading (`mild`, `moderate`, `severe`) with confidence scoring and cultural/organic/chemical protocols.
+* **Live Meteorological Spray Advisor:** Real-time temperature, wind speed, and rainfall safety checks via Open-Meteo before spraying.
+* **Deterministic Dilution Calculator:** Exact water volume (`200 L/acre` / `500 L/hectare`) and active chemical mixing math.
+* **Standardized Field Prescription:** Printable diagnostic and dosage summary ready for agricultural supply stores.
 # 🌿 AgriScan — AI-Powered Plant Disease Diagnostic System
 
 **AgriScan** is an end-to-end AI diagnostic web application designed to help farmers and agricultural workers identify crop diseases early, receive localized treatment advisories, and calculate accurate pesticide/fertilizer dilutions.
