@@ -1,3 +1,4 @@
+https://www.agensi.io/r/AYUSHIKOUL
 # 🌿 AgriScan — AI-Powered Plant Disease Diagnostic System
 
 **AgriScan** is an end-to-end AI diagnostic web application designed to help farmers and agricultural workers identify crop diseases early, receive localized treatment advisories, and calculate accurate pesticide/fertilizer dilutions.
